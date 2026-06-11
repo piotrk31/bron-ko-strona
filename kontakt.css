@@ -1,0 +1,59 @@
+.sekcja {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 32px 16px 64px;
+}
+
+.kontakt-karta {
+  flex: 1 1 240px;
+  max-width: 300px;
+  min-height: 140px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #fff;
+  border-radius: 10px;
+}
+
+.kontakt-tytul {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #15365a;
+  margin-bottom: 12px;
+}
+
+.kontakt-tytul i {
+  color: #e8912a;
+  margin-right: 8px;
+}
+
+.opis {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #5a6270;
+}
+
+.opis a {
+  color: #1e4a7a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.opis a:hover {
+  text-decoration: underline;
+}
+
+@media only screen and (max-width: 600px) {
+  .kontakt-karta {
+    max-width: 100%;
+  }
+}

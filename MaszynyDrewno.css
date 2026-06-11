@@ -1,0 +1,83 @@
+.BlokRzad {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  max-width: 1000px;
+  flex-wrap: wrap;
+}
+
+.ZdjecieMaszyny {
+  flex: 1 1 280px;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.napisy {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.tytulMaszyny {
+  font-weight: 700;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  padding-bottom: 12px;
+  margin: 0 0 8px;
+  color: #15365a;
+  text-align: center;
+}
+
+.opisMaszyny {
+  max-width: 520px;
+  text-align: center;
+  margin: 0 auto 20px;
+  font-size: 1.05rem;
+  color: #5a6270;
+  line-height: 1.7;
+}
+
+.btn-maszyna {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  min-height: 48px;
+  padding: 10px 20px;
+  background-color: #1e4a7a;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+.btn-maszyna:hover,
+.btn-maszyna:focus-visible {
+  background-color: #15365a;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(30, 74, 122, 0.28);
+}
+
+.strzalkaMaszyny {
+  width: 22px;
+  height: auto;
+}
+
+@media only screen and (max-width: 640px) {
+  .BlokRzad {
+    padding: 24px 16px;
+  }
+
+  .opisMaszyny {
+    text-align: left;
+  }
+}

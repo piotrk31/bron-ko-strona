@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Przenośnik taśmowy do drewna – szczegóły produktu Bron-Ko.">
+  <title>Przenośnik taśmowy – Bron-Ko</title>
+  <link rel="stylesheet" href="Bronko.css">
+  <link rel="stylesheet" href="MaszynaDrewnoJeden.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="common.js" defer></script>
+  <script src="Bronko.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <div id="all">
+    <header id="title">
+      <nav class="menu" aria-label="Menu główne">
+        <div class="topnav" id="myTopnav">
+          <a href="Bronko.html" class="logo-link" aria-label="Bron-Ko – strona główna">
+            <img src="img/Bron-ko.png" alt="Logo Bron-Ko" class="logo">
+          </a>
+          <div class="topnav-links">
+            <a href="Bronko.html">Strona główna</a>
+            <a href="Oferta.html">Oferta</a>
+            <a href="O_Nas.html">O nas</a>
+            <a href="Kontakt.html">Kontakt</a>
+          </div>
+          <button type="button" class="icon" onclick="toggleMenu()" aria-label="Otwórz menu" aria-expanded="false">
+            <i class="fa fa-bars" aria-hidden="true"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="Rzad">
+        <div class="slideshow-container" role="region" aria-label="Galeria zdjęć produktu">
+          <div class="mySlides1">
+            <img class="zdjecieprzejscie" src="img/Maszyna_tlo.svg" alt="Przenośnik taśmowy – widok 1">
+            <p class="wsrodku">1/3</p>
+          </div>
+          <div class="mySlides1">
+            <img class="zdjecieprzejscie" src="img/Bron-ko.png" alt="Przenośnik taśmowy – widok 2">
+            <p class="wsrodku">2/3</p>
+          </div>
+          <div class="mySlides1">
+            <img class="zdjecieprzejscie" src="img/Maszyna_tlo.svg" alt="Przenośnik taśmowy – widok 3">
+            <p class="wsrodku">3/3</p>
+          </div>
+
+          <button type="button" class="back" onclick="plusSlides(-1, 0)" aria-label="Poprzednie zdjęcie">
+            <img class="strzalkazdjecie" src="img/StrzalkaZdjecie.svg" alt="">
+          </button>
+          <button type="button" class="next" onclick="plusSlides(1, 0)" aria-label="Następne zdjęcie">
+            <img class="strzalkazdjecie strzalkaprawo" src="img/StrzalkaZdjecie.svg" alt="">
+          </button>
+        </div>
+
+        <div class="napisy">
+          <h1 class="tytulJeden">Przenośnik taśmowy</h1>
+          <a class="kontakt btn-kontakt" href="Kontakt.html">Skontaktuj się z nami</a>
+        </div>
+      </div>
+
+      <article class="DivOpisMaszynyPodstrona">
+        <h2 class="tytulMaszynyPodstrona">Opis</h2>
+        <p class="opisMaszynyPodstrona">
+          Przenośnik taśmowy Bron-Ko to urządzenie przeznaczone do transportu drewna w tartakach i zakładach przetwórstwa. Konstrukcja wykonana jest z trwałych materiałów, a napęd dobrany do wymagań produkcyjnych klienta. Oferujemy wersje półautomatyczne i automatyczne, z możliwością integracji z istniejącą linią. Realizujemy remonty, modernizacje oraz produkcję urządzeń według indywidualnego projektu.
+        </p>
+      </article>
+    </main>
+
+    <footer id="footer">
+      <div class="stopka">
+        <p class="tekst_stopka">
+          <strong>Adres:</strong><br>
+          Gąsawy Plebańskie 33<br>
+          26-502 Jastrząb
+        </p>
+      </div>
+      <div class="stopka">
+        <p class="tekst_stopka">
+          <strong>Telefon:</strong><br>
+          <a href="tel:+48608419149">608 419 149</a><br><br>
+          <strong>E-mail:</strong><br>
+          <a href="mailto:bronislaw.korba@gmail.com">bronislaw.korba@gmail.com</a>
+        </p>
+      </div>
+    </footer>
+
+    <div id="ender">
+      <p class="size">&copy; 2026 Bron-Ko. Wszelkie prawa zastrzeżone.</p>
+      <p class="autor">Created by: P. Korba</p>
+    </div>
+  </div>
+
+  <script src="podstrony.js"></script>
+</body>
+</html>

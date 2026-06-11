@@ -1,0 +1,59 @@
+.sekcja {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.blok {
+  width: 100%;
+  max-width: 720px;
+  min-height: 160px;
+  background-color: var(--color-white, #fff);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  margin: 0 auto 24px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.tytul {
+  font-weight: 700;
+  font-size: clamp(1.25rem, 2.5vw, 1.6rem);
+  color: #15365a;
+  margin-bottom: 12px;
+}
+
+.opis {
+  padding: 0 8px;
+  font-size: 1.05rem;
+  color: #5a6270;
+  line-height: 1.7;
+}
+
+.lista-uslug {
+  list-style: none;
+  max-width: 360px;
+  margin: 16px auto 0;
+  text-align: left;
+}
+
+.lista-uslug li {
+  padding: 8px 0 8px 28px;
+  position: relative;
+  font-size: 1.05rem;
+  color: #5a6270;
+}
+
+.lista-uslug li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #e8912a;
+  font-weight: 700;
+}
+
+@media only screen and (max-width: 600px) {
+  .blok {
+    padding: 1.25rem;
+  }
+}

@@ -1,0 +1,162 @@
+.Rzad {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  max-width: 1000px;
+  flex-wrap: wrap;
+}
+
+.napisy {
+  flex: 1 1 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.tytulJeden {
+  font-weight: 700;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  padding-bottom: 16px;
+  margin: 0;
+  color: #15365a;
+  text-align: center;
+}
+
+.btn-kontakt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 24px;
+  color: #fff;
+  background-color: #e8912a;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.btn-kontakt:hover,
+.btn-kontakt:focus-visible {
+  background-color: #c97412;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(201, 116, 18, 0.35);
+}
+
+.DivOpisMaszynyPodstrona {
+  width: min(720px, 92vw);
+  min-height: 160px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  margin: 0 auto 64px;
+  border-radius: 10px;
+}
+
+.tytulMaszynyPodstrona {
+  font-weight: 700;
+  font-size: clamp(1.4rem, 3vw, 1.8rem);
+  text-align: center;
+  margin-bottom: 16px;
+  color: #15365a;
+}
+
+.opisMaszynyPodstrona {
+  text-align: center;
+  font-size: 1.05rem;
+  color: #5a6270;
+  line-height: 1.7;
+}
+
+.mySlides1 {
+  display: none;
+}
+
+.zdjecieprzejscie {
+  width: 100%;
+  vertical-align: middle;
+  border-radius: 10px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.slideshow-container {
+  flex: 1 1 320px;
+  max-width: 500px;
+  position: relative;
+}
+
+.back,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 10px;
+  color: #fff;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 6px;
+  transition: background-color 0.25s ease;
+}
+
+.back {
+  left: 8px;
+}
+
+.next {
+  right: 8px;
+}
+
+.back:hover,
+.next:hover {
+  background-color: #e2e8f0;
+}
+
+.wsrodku {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin: 0;
+  padding: 6px 10px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  border-radius: 6px;
+}
+
+.strzalkazdjecie {
+  width: 18px;
+  height: auto;
+  display: block;
+}
+
+.strzalkaprawo {
+  transform: rotate(180deg);
+}
+
+@media only screen and (max-width: 640px) {
+  .Rzad {
+    padding: 24px 16px;
+  }
+
+  .napisy {
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media only screen and (max-width: 475px) {
+  .strzalkazdjecie {
+    width: 12px;
+  }
+
+  .back,
+  .next {
+    padding: 6px;
+  }
+}
